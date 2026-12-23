@@ -15,3 +15,5 @@ Get **FlowState Setup** from the latest release on the right. It installs FlowSt
 This page only holds FlowState's signed releases. FlowState checks every update's signature and refuses anything that isn't genuine.
 
 FlowState by Digital Rewired
+Created by Dean Richter
+scatterproductionsdean@gmail.com
